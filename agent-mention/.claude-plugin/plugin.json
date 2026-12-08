@@ -1,0 +1,1 @@
+{ "name": "agent-mention", "version": "0.1.0", "description": "Complete @@<name> to a running agent or peer session, and tell the model to message it." }

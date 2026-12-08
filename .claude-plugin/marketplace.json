@@ -1,0 +1,8 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "mwyndham" },
+  "plugins": [
+    { "name": "custom-ui", "source": "./custom-ui" },
+    { "name": "agent-mention", "source": "./agent-mention" }
+  ]
+}
