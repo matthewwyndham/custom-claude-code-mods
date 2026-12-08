@@ -24,6 +24,10 @@ The mod finds other sessions by reading the files that Claude Code keeps in `~/.
 That format is internal to Claude Code. If a release changes it, other sessions drop out of the
 `@@` menu, and a mention of one resolves only to the word after `@@`. Subagents keep working.
 
+<img width="845" height="158" alt="image" src="https://github.com/user-attachments/assets/966dfc86-b453-4c66-9452-b3ee42dcdfd9" />
+<img width="848" height="135" alt="image" src="https://github.com/user-attachments/assets/3dd91818-b33f-482b-9dcd-47beb4ea89f1" />
+
+
 ## custom-ui
 
 Changes how the terminal draws the conversation:
